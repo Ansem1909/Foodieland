@@ -53,7 +53,7 @@ export default (props) => {
             href="/"
           >
             <span>View Recipes</span>
-            <Icon name="play"/>
+            <Icon name="play" hasFill/>
           </Button>
         </footer>
 

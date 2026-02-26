@@ -1,13 +1,17 @@
 .hero-card {
   display: grid;
   grid-template-columns: 48.4375% 1fr;
-  border-radius: var(--border-radius-m);
-  overflow: hidden;
 
   &__body {
     padding: 50px;
     background-color: var(--color-blue);
   }
+
+  &__image {
+    height: 100%;
+    object-fit: cover;
+  }
+
 
   &__category {
     &:not(:last-child) {
@@ -22,6 +26,7 @@
     font-weight: 600;
     background-color: var(--color-white);
     border-radius: var(--border-radius);
+    filter: drop-shadow(var(--drop-shadow));
   }
 
   &__title {
@@ -66,6 +71,10 @@
 
 
   &__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 16px;
     margin-top: auto;
   }
 
