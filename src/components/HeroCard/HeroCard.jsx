@@ -53,10 +53,17 @@ export default (props) => {
             href="/"
           >
             <span>View Recipes</span>
-            <Icon name="play" hasFill/>
+            <Icon name="play" hasFill />
           </Button>
         </footer>
-
+        <img
+          className="hero-card__badge"
+          src="/images/badge.svg"
+          alt="Handpicked recipes"
+          width={150}
+          height={150}
+          loading="lazy"
+        />
       </div>
       <Image
         className="hero-card__image"
@@ -64,7 +71,6 @@ export default (props) => {
         width={660}
         height={640}
       />
-
     </div>
   )
 }
