@@ -6,8 +6,8 @@
   height: 60px;
   min-width: 200px;
   padding-inline: 16px;
+  font-size: 16px;
   font-weight: 600;
-  font-size: 14px;
   letter-spacing: -0.28px;
   color: var(--color-white);
   background-color: var(--color-black);
@@ -17,5 +17,16 @@
   @include hover {
     color: var(--color-black);
     background-color: var(--color-white);
+  }
+
+  &--blue {
+    color: var(--color-black);
+    background-color: var(--color-blue);
+    border-color: var(--color-blue);
+
+    @include hover {
+      color: var(--color-black);
+      border-color: var(--color-black);
+    }
   }
 }
