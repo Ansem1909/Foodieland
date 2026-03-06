@@ -8,33 +8,33 @@ export default () => {
   const categories = [
     {
       title: 'Breakfast',
-      imageSrc: '/src/assets/images/categories/breakfast.png',
-      gradient: 'linear-gradient(180deg, rgba(112, 130, 70, 0.00) 0%, rgba(112, 130, 70, 0.10) 100%)',
+      imgSrc: '/src/assets/images/categories/breakfast.png',
+      color: 'rgb(112 130 70)',
     },
     {
       title: 'Vegan',
-      imageSrc: '/src/assets/images/categories/vegan.png',
-      gradient: 'linear-gradient(180deg, rgba(108, 198, 63, 0.00) 0%, rgba(108, 198, 63, 0.10) 100%)',
+      imgSrc: '/src/assets/images/categories/vegan.png',
+      color: 'rgb(108 198 63)',
     },
     {
       title: 'Meat',
-      imageSrc: '/src/assets/images/categories/meat.png',
-      gradient: 'linear-gradient(180deg, rgba(204, 38, 27, 0.00) 0%, rgba(204, 38, 27, 0.10) 100%)',
+      imgSrc: '/src/assets/images/categories/meat.png',
+      color: 'rgb(204 38 27)',
     },
     {
       title: 'Dessert',
-      imageSrc: '/src/assets/images/categories/dessert.png',
-      gradient: 'linear-gradient(180deg, rgba(240, 158, 0, 0.00) 0%, rgba(240, 158, 0, 0.10) 100%)',
+      imgSrc: '/src/assets/images/categories/dessert.png',
+      color: 'rgb(240 158 0)',
     },
     {
       title: 'Lunch',
-      imageSrc: '/src/assets/images/categories/lunch.png',
-      gradient: 'linear-gradient(180deg, rgba(0, 0, 0, 0.00) 0%, rgba(0, 0, 0, 0.05) 100%)',
+      imgSrc: '/src/assets/images/categories/lunch.png',
+      color: 'rgb(44 44 44)',
     },
     {
       title: 'Chocolate',
-      imageSrc: '/src/assets/images/categories/chocolate.png',
-      gradient: 'linear-gradient(180deg, rgba(0, 0, 0, 0.00) 0%, rgba(0, 0, 0, 0.05) 100%)',
+      imgSrc: '/src/assets/images/categories/chocolate.png',
+      color: 'rgb(44 44 44)',
     },
   ]
 
@@ -46,7 +46,7 @@ export default () => {
     >
       <Grid columns={6}>
         {categories.map((category, index) => (
-          <CategoryCard {...category} key={index} />
+          <CategoryCard {...category} key={category.title} />
         ))}
       </Grid>
     </Section>
