@@ -6,10 +6,16 @@ export default (props) => {
   const {
     className,
     items,
+    // '' (default) || 'rounded'
+    type = '',
   } = props
 
   return (
-    <div className={clsx('tags', className)}>
+    <div className={clsx(
+      'tags',
+      type === 'rounded' && 'tags--rounded',
+      className
+    )}>
       <ul className="tags__list">
         {items.map(({ iconName, label }, index) => (
           <li className="tags__item" key={index}>

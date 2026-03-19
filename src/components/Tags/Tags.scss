@@ -1,20 +1,32 @@
 .tags {
-  &-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+  --tagsListGapX: 24px;
+  --tagsItemPadding: 0;
+  --tagsItemBackgroundColor: transparent;
+  --tagsItemBorderRadius: 0;
+
+  &--rounded {
+    --tagsListGapX: 16px;
+    --tagsItemPadding: 8px 16px;
+    --tagsItemBackgroundColor: var(--color-gray-50);
+    --tagsItemBorderRadius: var(--border-radius);
   }
 
-  &-item {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--tagsListGapX);
+  }
+
+  &__item {
     display: inline-flex;
     align-items: center;
     column-gap: 10px;
-    padding: 8px 16px;
-    background-color: var(--color-gray-50);
-    border-radius: var(--border-radius);
+    padding: var(--tagsItemPadding);
+    background-color: var(--tagsItemBackgroundColor);
+    border-radius: var(--tagsItemBorderRadius);
   }
 
-  &-lable {
+  &__lable {
     color: var(--color-gray-600);
   }
 }

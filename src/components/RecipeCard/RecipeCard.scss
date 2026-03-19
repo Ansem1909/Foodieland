@@ -1,3 +1,54 @@
-.RecipeCard {
+.recipe-card {
+  position: relative;
 
+  &__link {
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+    padding: 16px 16px 32px;
+    border-radius: var(--border-radius);
+    background-image: var(--gradient);
+  }
+
+  &__image {
+    width: 100%;
+    border-radius: calc(var(--border-radius) / 3 * 2);
+  }
+
+  &__tags {
+    color: initial;
+  }
+
+  &__like-button {
+    @include flex-center(true);
+
+    position: absolute;
+    top: 36px;
+    right: 36px;
+    width: 48px;
+    aspect-ratio: 1;
+    padding: 0;
+    color: var(--color-gray-alt);
+    background-color: var(--color-white);
+    border: none;
+    border-radius: 50%;
+
+    @include hover{
+      background-color: var(--color-black);
+    }
+
+    &.is-liked {
+      color: var(--color-accent);
+
+      svg {
+        filter: drop-shadow(
+          0 5px 10px color-mix(
+            in srgb,
+            var(--color-accent) 20%,
+            transparent
+          )
+        );
+      }
+    }
+  }
 }
