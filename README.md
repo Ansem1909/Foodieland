@@ -1,60 +1,35 @@
-# 🧱 Friendly Frontend Starter
+# Foodieland
 
-Стартер для современных фронтенд-проектов на базе [Minista](https://minista.qranoko.jp/) с поддержкой JSX (без React), SCSS, линтинга и автоформатирования.
+Верстка главной страницы кулинарного блога Foodieland по макету из Figma. Проект выполнен с использованием современного фронтенд-стартера с поддержкой JSX, SCSS и адаптивной верстки.
 
-## 🚀 Быстрый старт
+🔗 **Демо:** [Ссылка на Vercel]() 
 
-Создайте проект с помощью `npm create`:
+📱 **Макет:** [Figma](https://www.figma.com/design/2z1GS5I1vYSuL2RiOnJK49/Foodieland?node-id=0-1&p=f&t=mZJuSAca4DqGZd5R-0)
 
-```bash
-npm create friendly-frontend@latest
-```
+## 📋 Реализованные секции
 
-Для TypeScript-версии добавьте флаг `--ts`:
+- **Header** — навигация по сайту
+- **Hero** — главный баннер-слайдер с рецептом недели
+- **Categories** — категории рецептов
+- **Simple & Tasty Recipes** — простые и вкусные рецепты
+- **Recipes** — секция с популярными рецептами
+- **Banner** — промо-баннер с призывом подписаться
+- **Instagram View** — галерея с фотографиями из Instagram
+- **Subscribe** — форма подписки на рассылку 
+- **Footer** — навигация и контакты
 
-```bash
-npm create friendly-frontend@latest -- --ts
-```
+## 🛠 Технологии
 
-## 📦 Что внутри
+Проект разработан на базе **[Friendly Frontend Starter](https://github.com/aleksanderlamkov/friendly-frontend-starter)**
 
-Стартер включает:
+- **Министа (Minista)** — легковесный фреймворк с поддержкой JSX без React
+- **Vite** — быстрая сборка и HMR
+- **SCSS** — препроцессор для стилизации
+- **PostCSS** — автопрефиксер и конвертация px в rem
+- **Адаптивная верстка** — медиазапросы для мобильных, планшетов и десктопов
+- **ESLint, Stylelint, Prettier** — линтинг и автоформатирование кода
 
-- [Minista](https://minista.qranoko.jp/) с поддержкой JSX без React
-- Сборка через [Vite](https://vite.dev/)
-- Стили:
-  - [SCSS](https://sass-lang.com/)
-  - [PostCSS](https://postcss.org/) + плагины: [`preset-env`](https://www.npmjs.com/package/postcss-preset-env), [`pxtorem`](https://www.npmjs.com/package/postcss-pxtorem)
-  - CSS Normalize: [`@a1rth/css-normalize`](https://www.npmjs.com/package/@a1rth/css-normalize)
-  - Утилитарные миксины и функции в `src/styles/helpers`
-- Полезные зависимости:
-  - [`clsx`](https://www.npmjs.com/package/clsx) — удобное объединение CSS-классов
-  - [`imask`](https://www.npmjs.com/package/imask) — маски для полей ввода
-- Линтинг и форматирование:
-  - [`ESLint`](https://eslint.org/), [`Stylelint`](https://stylelint.io/), [`Prettier`](https://prettier.io/)
-  - Общая конфигурация: [`friendly-frontend-lint-config`](https://www.npmjs.com/package/friendly-frontend-lint-config)
-- Удобства:
-  - Алиасы через `jsconfig.json` (`@/ → src/`)
-  - Готовая структура `src/` с компонентами, секциями, утилитами и layout’ами
-
-## 🚀 Скрипты
-
-```bash
-npm run start         # Запуск в dev-режиме
-npm run build         # Сборка
-npm run preview       # Локальный просмотр сборки
-
-npm run lint:js       # Проверка JS-кода
-npm run lint:js:fix   # Автоисправление JS-кода
-npm run lint:css      # Проверка CSS-кода
-npm run lint:css:fix  # Автоисправление CSS-кода
-npm run format        # Проверка форматирования
-npm run format:fix    # Форматирование
-npm run lint          # Полная проверка кода и форматирования без исправлений
-npm run lint:fix      # Полная проверка с автоисправлением и форматированием
-```
-
-## ⚙️ Структура проекта
+## 📁 Структура проекта
 
 ```csharp
 ├── public/               # Статичные файлы, не обрабатываемые сборщиком
@@ -89,69 +64,27 @@ npm run lint:fix      # Полная проверка с автоисправл�
 └── stylelint.config.js    # Конфигурация Stylelint (проверка CSS/SCSS)
 ```
 
-## 🧠 Что особенно удобно
+## 🚀 Запуск проекта
 
-- JSX без React — почти как HTML, но мощнее: можно вставлять JS и выносить куски разметки в отдельные файлы
-- [Vite](https://vite.dev/) под капотом — [Minista](https://minista.qranoko.jp/) использует [Vite](https://vite.dev/) как сборщик, так что всё быстро, современно и с поддержкой HMR
-- Компонент `Icon` с автонастройкой цвета. Поверх встроенного `<Icon>` реализован `src/components/Icon.jsx`, который: прокидывает `fill`, `stroke` и использует `currentColor`, чтобы цвет SVG-иконки подстраивался под цвет текста и корректно работал как с fill, так и со stroke-иконками.
-- Мощные Sass-хелперы — в `src/styles/helpers/` лежат:
-  - функции (`fluid`, `fluid-to-laptop`)
-  - миксины для медиа-запросов (`mobile`, `mobile-above`, `hover` и т. п.)
-  - переменные и константы
-  - Утилитарные CSS-классы — для типовых задач:
-    - `.container`
-    - `.visually-hidden`
-    - `.visible-tablet`, `.hidden-tablet`
-    - `.visible-mobile`, `.hidden-mobile`
+```bash
+# Установка зависимостей
+npm install
 
-## 📚 Документация Minista
+# Запуск в режиме разработки
+npm run start
 
-Если вы не знакомы с Minista — обязательно загляните в официальную документацию:
+# Сборка проекта
+npm run build
 
-> 🔗 https://minista.qranoko.jp/docs/
+# Локальный просмотр сборки
+npm run preview
 
-Рекомендуем к прочтению:
 
-- 📄 Конфигурация Minista — `minista.config.js`
-  - https://minista.qranoko.jp/docs/config-file
-- 🧱 Глобальный layout — `src/global.jsx`
-  - https://minista.qranoko.jp/docs/global
-- 🧾 Метаданные страниц — переменная `metadata` в `src/pages/**.jsx`
-  - https://minista.qranoko.jp/docs/metadata
-- 🧠 Компонент `<Head>` — для добавления `<meta>`, `<title>` и прочего
-  - https://minista.qranoko.jp/docs/head
-- 🖼 Компонент `<Image>` — для оптимизированной загрузки изображений
-  - https://minista.qranoko.jp/docs/image
-- 🧩 Компонент `<Icon>` — SVG-спрайт и иконки
-  - https://minista.qranoko.jp/docs/svg-sprite-icon
-    > ☝️ В нашем шаблоне поверх встроенного `<Icon>` реализован компонент-обёртка `src/components/Icon.jsx`.
-    > Он автоматически прокидывает нужные атрибуты (`fill`, `stroke`) и использует `currentColor` —
-    > чтобы удобно управлять цветом иконки через CSS, независимо от оригинальной реализации SVG.
+🎨 Адаптивность
+Проект полностью адаптивен и корректно отображается на:
 
-## 📝 Советы
+📱 Мобильных устройствах (360px и выше)
 
-Для TypeScript-версии используйте `npm create friendly-frontend@latest -- --ts`
+📟 Планшетах (768px и выше)
 
-## ❓ FAQ
-
-### Почему используется JSX без React?
-
-Благодаря Minista. Это позволяет использовать знакомый синтаксис, но без нагрузки от React — идеально для статичных и маркетинговых сайтов.
-
-### Это можно развернуть на Netlify/Vercel?
-
-Да. Это обычная статика — после `npm run build` можно деплоить куда угодно.
-
-## Обратная связь
-
-Если нашли баг или хотите предложить улучшение — открывайте issue или присылайте pull request.
-
-GitHub: https://github.com/aleksanderlamkov/friendly-frontend-starter
-
-## Лицензия
-
-MIT
-
----
-
-**Автор:** [Александр Ламков](https://www.youtube.com/@AleksanderLamkov)
+💻 Ноутбуках и десктопах (1024px и выше)
