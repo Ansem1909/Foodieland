@@ -1,0 +1,126 @@
+[
+  {
+    "type": "recipe",
+    "title": "Mixed Tropical Fruit Salad with Superfood Boosts ",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Healthy"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/fruitSalad.jpg",
+    "isLiked": true
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Western"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/cheeseburger.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Healthy Japanese Fried Rice with Asparagus",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Healthy"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/friedRice.jpg",
+    "isLiked": true
+  },
+  {
+    "type": "recipe",
+    "title": "Cauliflower Walnut Vegetarian Taco Meat",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Eastern"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/taco.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Rainbow Chicken Salad with Almond Honey Mustard Dressing",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Healthy"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/chickenSalad.jpg",
+    "isLiked": true
+  },
+  {
+    "type": "recipe",
+    "title": "Barbeque Spicy Sandwiches with Chips ",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Snack"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/sandwiches.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Firecracker Vegan Lettuce Wraps - Spicy! ",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Seafood"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/lettuceWraps.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Chicken Ramen Soup with Mushroom",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Japanese"
+      }
+    ],
+    "imgSrc": "/src/assets/images/dailyRecipes/ramen.jpg",
+    "isLiked": true
+  }
+]

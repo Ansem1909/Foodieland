@@ -17,7 +17,7 @@ export default () => {
               minim
             </p>
           </div>
-          <Button href="/">Learn more</Button>
+          <Button className="banner__button" href="/">Learn more</Button>
         </div>
         <Image
           className="banner__image"
