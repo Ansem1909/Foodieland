@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodieland | Home</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/Foodieland/assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Foodieland/assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Foodieland/assets/images/favicon-16x16.png">
+    <link rel="manifest" href="/Foodieland/assets/site.webmanifest">
+    <script src="/Foodieland/assets/main.js" type="module"></script>
+    <link rel="stylesheet" href="/Foodieland/assets/bundle.css">
+  </head>
+  <body>
+    <header class="header" data-js-mobile-menu="">
+      <div class="header__inner container">
+        <a class="logo header__logo" href="/" title="Home" aria-label="Home">
+          <img class="logo__image" src="/images/logo.svg" alt="" width="110" height="30" loading="lazy">
+        </a>
+        <nav class="header__menu" data-js-mobile-menu-overlay="">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a class="header__menu-link is-active" href="/">Home</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="/recipes">Recipes</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="/blog">Blog</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="/contact">Contact</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="/about">About us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="soc1als header__soc1als">
+          <ul class="soc1als__list">
+            <li class="soc1als__item">
+              <a class="soc1als__link" href="/" title="Facebook"><span class="visually-hidden">Facebook</span><span class="icon">
+                  <svg fill="currentColor" stroke="none">
+                    <use href="/Foodieland/assets/images/icons.svg#facebook"></use>
+                  </svg>
+                </span></a>
+            </li>
+            <li class="soc1als__item">
+              <a class="soc1als__link" href="/" title="Twitter"><span class="visually-hidden">Twitter</span><span class="icon">
+                  <svg fill="currentColor" stroke="none">
+                    <use href="/Foodieland/assets/images/icons.svg#twitter"></use>
+                  </svg>
+                </span></a>
+            </li>
+            <li class="soc1als__item">
+              <a class="soc1als__link" href="/" title="Instagram"><span class="visually-hidden">Instagram</span><span class="icon">
+                  <svg fill="currentColor" stroke="none">
+                    <use href="/Foodieland/assets/images/icons.svg#instagram"></use>
+                  </svg>
+                </span></a>
+            </li>
+          </ul>
+        </div>
+        <button class="burger-button header__burger-button visible-mobile" type="button" aria-label="Open menu" title="Open menu" data-js-mobile-menu-burger-button="">
+          <svg class="burger-button__svg" width="30" height="30" viewBox="0 0 100 100">
+            <path class="burger-button__line burger-button__line--1" d="M 20,29.000046 H 80.000231 C 80.000231,29.000046 94.498839,28.817352 94.532987,66.711331 94.543142,77.980673 90.966081,81.670246 85.259173,81.668997 79.552261,81.667751 75.000211,74.999942 75.000211,74.999942 L 25.000021,25.000058"></path>
+            <path class="burger-button__line burger-button__line--2" d="M 20,50 H 80"></path>
+            <path class="burger-button__line burger-button__line--3" d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main class="content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__slider swiper" data-js-slider="{&quot;spaceBetween&quot;:120,&quot;slidesPerView&quot;:&quot;auto&quot;,&quot;centeredSlides&quot;:true,&quot;initialSlide&quot;:2,&quot;loop&quot;:true,&quot;effect&quot;:&quot;coverflow&quot;,&quot;rotate&quot;:0}">
+          <ul class="hero__slider-list swiper-wrapper">
+            <li class="hero__slider-item swiper-slide">
+              <div class="hero-card">
+                <div class="hero-card__body">
+                  <header class="hero-card__category">
+                    <img srcset="/Foodieland/assets/images/scroll-24x24.png 24w" src="/Foodieland/assets/images/scroll-24x24.png" sizes="(min-width: 24px) 24px, 100vw" width="24" height="24" alt decoding="async" loading="lazy" class="hero-card__category__image"><span>Hot Recipes</span>
+                  </header>
+                  <h1 class="hero-card__title">Spicy delicious chicken wings</h1>
+                  <div class="hero-card__description">
+                    <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+                  </div>
+                  <div class="tags tags--rounded hero-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Chicken</span></li>
+                    </ul>
+                  </div>
+                  <footer class="hero-card__footer">
+                    <div class="author-card hero-card__author">
+                      <img srcset="/Foodieland/assets/images/man-50x50.jpg 50w" src="/Foodieland/assets/images/man-50x50.jpg" sizes="(min-width: 50px) 50px, 100vw" width="50" height="50" alt decoding="async" loading="lazy" class="author-card__image">
+                      <div class="author-card__body">
+                        <h3 class="author-card__name">John Smith</h3>
+                        <time class="author-card__date" dateTime="2022-03-15">15 March 2022</time>
+                      </div>
+                    </div>
+                    <a class="button hero-card__button" href="/"><span>View Recipes</span><span class="icon">
+                        <svg fill="currentColor" stroke="none">
+                          <use href="/Foodieland/assets/images/icons.svg#play"></use>
+                        </svg>
+                      </span></a>
+                  </footer>
+                  <img class="hero-card__badge" src="/images/badge.svg" alt="Handpicked recipes" width="150" height="150" loading="lazy">
+                </div>
+                <img srcset="/Foodieland/assets/images/chiken-360x349.jpg 360w, /Foodieland/assets/images/chiken-400x388.jpg 400w, /Foodieland/assets/images/chiken-640x621.jpg 640w, /Foodieland/assets/images/chiken-660x640.jpg 660w" src="/Foodieland/assets/images/chiken-660x640.jpg" sizes="(min-width: 660px) 660px, 100vw" width="660" height="640" alt decoding="async" loading="lazy" class="hero-card__image">
+              </div>
+            </li>
+            <li class="hero__slider-item swiper-slide">
+              <div class="hero-card">
+                <div class="hero-card__body">
+                  <header class="hero-card__category">
+                    <img srcset="/Foodieland/assets/images/scroll-24x24.png 24w" src="/Foodieland/assets/images/scroll-24x24.png" sizes="(min-width: 24px) 24px, 100vw" width="24" height="24" alt decoding="async" loading="lazy" class="hero-card__category__image"><span>Hot Recipes</span>
+                  </header>
+                  <h1 class="hero-card__title">Spicy delicious chicken wings</h1>
+                  <div class="hero-card__description">
+                    <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+                  </div>
+                  <div class="tags tags--rounded hero-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Chicken</span></li>
+                    </ul>
+                  </div>
+                  <footer class="hero-card__footer">
+                    <div class="author-card hero-card__author">
+                      <img srcset="/Foodieland/assets/images/man-50x50.jpg 50w" src="/Foodieland/assets/images/man-50x50.jpg" sizes="(min-width: 50px) 50px, 100vw" width="50" height="50" alt decoding="async" loading="lazy" class="author-card__image">
+                      <div class="author-card__body">
+                        <h3 class="author-card__name">John Smith</h3>
+                        <time class="author-card__date" dateTime="2022-03-15">15 March 2022</time>
+                      </div>
+                    </div>
+                    <a class="button hero-card__button" href="/"><span>View Recipes</span><span class="icon">
+                        <svg fill="currentColor" stroke="none">
+                          <use href="/Foodieland/assets/images/icons.svg#play"></use>
+                        </svg>
+                      </span></a>
+                  </footer>
+                  <img class="hero-card__badge" src="/images/badge.svg" alt="Handpicked recipes" width="150" height="150" loading="lazy">
+                </div>
+                <img srcset="/Foodieland/assets/images/chiken-360x349.jpg 360w, /Foodieland/assets/images/chiken-400x388.jpg 400w, /Foodieland/assets/images/chiken-640x621.jpg 640w, /Foodieland/assets/images/chiken-660x640.jpg 660w" src="/Foodieland/assets/images/chiken-660x640.jpg" sizes="(min-width: 660px) 660px, 100vw" width="660" height="640" alt decoding="async" loading="lazy" class="hero-card__image">
+              </div>
+            </li>
+            <li class="hero__slider-item swiper-slide">
+              <div class="hero-card">
+                <div class="hero-card__body">
+                  <header class="hero-card__category">
+                    <img srcset="/Foodieland/assets/images/scroll-24x24.png 24w" src="/Foodieland/assets/images/scroll-24x24.png" sizes="(min-width: 24px) 24px, 100vw" width="24" height="24" alt decoding="async" loading="lazy" class="hero-card__category__image"><span>Hot Recipes</span>
+                  </header>
+                  <h1 class="hero-card__title">Spicy delicious chicken wings</h1>
+                  <div class="hero-card__description">
+                    <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+                  </div>
+                  <div class="tags tags--rounded hero-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Chicken</span></li>
+                    </ul>
+                  </div>
+                  <footer class="hero-card__footer">
+                    <div class="author-card hero-card__author">
+                      <img srcset="/Foodieland/assets/images/man-50x50.jpg 50w" src="/Foodieland/assets/images/man-50x50.jpg" sizes="(min-width: 50px) 50px, 100vw" width="50" height="50" alt decoding="async" loading="lazy" class="author-card__image">
+                      <div class="author-card__body">
+                        <h3 class="author-card__name">John Smith</h3>
+                        <time class="author-card__date" dateTime="2022-03-15">15 March 2022</time>
+                      </div>
+                    </div>
+                    <a class="button hero-card__button" href="/"><span>View Recipes</span><span class="icon">
+                        <svg fill="currentColor" stroke="none">
+                          <use href="/Foodieland/assets/images/icons.svg#play"></use>
+                        </svg>
+                      </span></a>
+                  </footer>
+                  <img class="hero-card__badge" src="/images/badge.svg" alt="Handpicked recipes" width="150" height="150" loading="lazy">
+                </div>
+                <img srcset="/Foodieland/assets/images/chiken-360x349.jpg 360w, /Foodieland/assets/images/chiken-400x388.jpg 400w, /Foodieland/assets/images/chiken-640x621.jpg 640w, /Foodieland/assets/images/chiken-660x640.jpg 660w" src="/Foodieland/assets/images/chiken-660x640.jpg" sizes="(min-width: 660px) 660px, 100vw" width="660" height="640" alt decoding="async" loading="lazy" class="hero-card__image">
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="categories">
+        <header class="section__header container">
+          <h2 class="section__title" id="categories">Categories</h2>
+          <a class="button section__link button--blue" href="/">View All Categories</a>
+        </header>
+        <div class="section__body container">
+          <ul class="grid grid--6">
+            <li class="grid__item">
+              <article class="category-card">
+                <div class="category-card__body" style="--categoryCardColor:rgb(112 130 70)">
+                  <div class="category-card__image-wrapper" style="--categoryCardImage:url(&#x27;/src/assets/images/categories/breakfast.png&#x27;)">
+                    <img srcset="/Foodieland/assets/images/breakfast-100x100.png 100w" src="/Foodieland/assets/images/breakfast-100x100.png" sizes="(min-width: 100px) 100px, 100vw" width="100" height="100" alt decoding="async" loading="lazy" class="category-card__image">
+                  </div>
+                  <h3 class="category-card__title h6">Breakfast</h3>
+                </div>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="category-card">
+                <div class="category-card__body" style="--categoryCardColor:rgb(108 198 63)">
+                  <div class="category-card__image-wrapper" style="--categoryCardImage:url(&#x27;/src/assets/images/categories/vegan.png&#x27;)">
+                    <img srcset="/Foodieland/assets/images/vegan-100x100.png 100w" src="/Foodieland/assets/images/vegan-100x100.png" sizes="(min-width: 100px) 100px, 100vw" width="100" height="100" alt decoding="async" loading="lazy" class="category-card__image">
+                  </div>
+                  <h3 class="category-card__title h6">Vegan</h3>
+                </div>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="category-card">
+                <div class="category-card__body" style="--categoryCardColor:rgb(204 38 27)">
+                  <div class="category-card__image-wrapper" style="--categoryCardImage:url(&#x27;/src/assets/images/categories/meat.png&#x27;)">
+                    <img srcset="/Foodieland/assets/images/meat-100x100.png 100w" src="/Foodieland/assets/images/meat-100x100.png" sizes="(min-width: 100px) 100px, 100vw" width="100" height="100" alt decoding="async" loading="lazy" class="category-card__image">
+                  </div>
+                  <h3 class="category-card__title h6">Meat</h3>
+                </div>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="category-card">
+                <div class="category-card__body" style="--categoryCardColor:rgb(240 158 0)">
+                  <div class="category-card__image-wrapper" style="--categoryCardImage:url(&#x27;/src/assets/images/categories/dessert.png&#x27;)">
+                    <img srcset="/Foodieland/assets/images/dessert-100x100.png 100w" src="/Foodieland/assets/images/dessert-100x100.png" sizes="(min-width: 100px) 100px, 100vw" width="100" height="100" alt decoding="async" loading="lazy" class="category-card__image">
+                  </div>
+                  <h3 class="category-card__title h6">Dessert</h3>
+                </div>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="category-card">
+                <div class="category-card__body" style="--categoryCardColor:rgb(44 44 44)">
+                  <div class="category-card__image-wrapper" style="--categoryCardImage:url(&#x27;/src/assets/images/categories/lunch.png&#x27;)">
+                    <img srcset="/Foodieland/assets/images/lunch-100x100.png 100w" src="/Foodieland/assets/images/lunch-100x100.png" sizes="(min-width: 100px) 100px, 100vw" width="100" height="100" alt decoding="async" loading="lazy" class="category-card__image">
+                  </div>
+                  <h3 class="category-card__title h6">Lunch</h3>
+                </div>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="category-card">
+                <div class="category-card__body" style="--categoryCardColor:rgb(44 44 44)">
+                  <div class="category-card__image-wrapper" style="--categoryCardImage:url(&#x27;/src/assets/images/categories/chocolate.png&#x27;)">
+                    <img srcset="/Foodieland/assets/images/chocolate-100x100.png 100w" src="/Foodieland/assets/images/chocolate-100x100.png" sizes="(min-width: 100px) 100px, 100vw" width="100" height="100" alt decoding="async" loading="lazy" class="category-card__image">
+                  </div>
+                  <h3 class="category-card__title h6">Chocolate</h3>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="recipes">
+        <header class="section__header container section__header--vertical">
+          <h2 class="section__title" id="recipes">Simple and tasty recipes</h2>
+          <div class="section__description">
+            <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+          </div>
+        </header>
+        <div class="section__body container">
+          <ul class="grid grid--3">
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/burger-360x245.jpg 360w, /Foodieland/assets/images/burger-368x250.jpg 368w" src="/Foodieland/assets/images/burger-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">Big and Juicy Wagyu Beef Cheeseburger</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Chicken</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/salmon-360x245.jpg 360w, /Foodieland/assets/images/salmon-368x250.jpg 368w" src="/Foodieland/assets/images/salmon-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Fish</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/pancakeHohey-360x245.jpg 360w, /Foodieland/assets/images/pancakeHohey-368x250.jpg 368w" src="/Foodieland/assets/images/pancakeHohey-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">Strawberry Oatmeal Pancake with Honey Syrup</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Breakfast</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/salad-360x245.jpg 360w, /Foodieland/assets/images/salad-368x250.jpg 368w" src="/Foodieland/assets/images/salad-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">Fresh and Healthy Mixed Mayonnaise Salad</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Healthy</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/meatballs-360x245.jpg 360w, /Foodieland/assets/images/meatballs-368x250.jpg 368w" src="/Foodieland/assets/images/meatballs-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">Chicken Meatballs with Cream Cheese</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Meat</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <a class="recipe-banner" href="/" style="--recipeBannerImg:url(/src/assets/images/recipes/bnner.jpg)">
+                <img class="ecipe-banner__title-image" src="/images/titleForBnner.svg" alt="Don’t forget to eat healthy food" width="172" height="60" loading="lazy">
+                <div class="recipe-banner__site">www.foodieland.com</div>
+              </a>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/fruityPancake-360x245.jpg 360w, /Foodieland/assets/images/fruityPancake-368x250.jpg 368w" src="/Foodieland/assets/images/fruityPancake-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">Fruity Pancake with Orange &amp; Blueberry</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Sweet</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/chickenAndRice-360x245.jpg 360w, /Foodieland/assets/images/chickenAndRice-368x250.jpg 368w" src="/Foodieland/assets/images/chickenAndRice-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">The Best Easy One Pot Chicken and Rice</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Snack</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/pasta-360x245.jpg 360w, /Foodieland/assets/images/pasta-368x250.jpg 368w" src="/Foodieland/assets/images/pasta-368x250.jpg" sizes="(min-width: 368px) 368px, 100vw" width="368" height="250" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h4">The Creamiest Creamy Chicken and Bacon Pasta</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Noodles</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <div class="banner">
+        <div class="banner__inner container">
+          <div class="banner__body">
+            <h2 class="banner__title">Everyone can be<br>a chef in their own kitchen</h2>
+            <div class="banner__description">
+              <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+            </div>
+            <a class="button banner__button" href="/">Learn more</a>
+          </div>
+          <img srcset="/Foodieland/assets/images/bnnerImg-360x302.png 360w, /Foodieland/assets/images/bnnerImg-400x336.png 400w, /Foodieland/assets/images/bnnerImg-640x538.png 640w, /Foodieland/assets/images/bnnerImg-710x597.png 710w" src="/Foodieland/assets/images/bnnerImg-710x597.png" sizes="(min-width: 710px) 710px, 100vw" width="710" height="597" alt decoding="async" loading="lazy" class="banner__image">
+        </div>
+      </div>
+      <section class="section instagram-view" aria-labelledby="instagram-view">
+        <header class="section__header container section__header--vertical">
+          <h2 class="section__title" id="instagram-view">Check out @foodieland on Instagram</h2>
+          <div class="section__description">
+            <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim </p>
+          </div>
+        </header>
+        <div class="section__body container">
+          <div class="instagram-view__body">
+            <ul class="grid grid--4">
+              <li class="grid__item">
+                <img srcset="/Foodieland/assets/images/instPost1-290x446.png 290w" src="/Foodieland/assets/images/instPost1-290x446.png" sizes="(min-width: 290px) 290px, 100vw" width="290" height="446" alt decoding="async" loading="lazy">
+              </li>
+              <li class="grid__item">
+                <img srcset="/Foodieland/assets/images/instPost2-290x446.png 290w" src="/Foodieland/assets/images/instPost2-290x446.png" sizes="(min-width: 290px) 290px, 100vw" width="290" height="446" alt decoding="async" loading="lazy">
+              </li>
+              <li class="grid__item">
+                <img srcset="/Foodieland/assets/images/instPost3-290x446.png 290w" src="/Foodieland/assets/images/instPost3-290x446.png" sizes="(min-width: 290px) 290px, 100vw" width="290" height="446" alt decoding="async" loading="lazy">
+              </li>
+              <li class="grid__item">
+                <img srcset="/Foodieland/assets/images/instPost4-290x446.png 290w" src="/Foodieland/assets/images/instPost4-290x446.png" sizes="(min-width: 290px) 290px, 100vw" width="290" height="446" alt decoding="async" loading="lazy">
+              </li>
+            </ul>
+            <a class="button" href="/">Visit Our Instagram<span class="icon">
+                <svg fill="currentColor" stroke="none">
+                  <use href="/Foodieland/assets/images/icons.svg#instagram"></use>
+                </svg>
+              </span></a>
+          </div>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="daily-recipes">
+        <header class="section__header container">
+          <h2 class="section__title" id="daily-recipes">Try this delicious recipe to make your day</h2>
+          <div class="section__description">
+            <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim</p>
+          </div>
+        </header>
+        <div class="section__body container">
+          <ul class="grid grid--4">
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/fruitSalad-290x200.jpg 290w" src="/Foodieland/assets/images/fruitSalad-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Mixed Tropical Fruit Salad with Superfood Boosts </h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Healthy</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/cheeseburger-290x200.jpg 290w" src="/Foodieland/assets/images/cheeseburger-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Big and Juicy Wagyu Beef Cheeseburger</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Western</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/friedRice-290x200.jpg 290w" src="/Foodieland/assets/images/friedRice-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Healthy Japanese Fried Rice with Asparagus</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Healthy</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/taco-290x200.jpg 290w" src="/Foodieland/assets/images/taco-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Cauliflower Walnut Vegetarian Taco Meat</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Eastern</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/chickenSalad-290x200.jpg 290w" src="/Foodieland/assets/images/chickenSalad-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Rainbow Chicken Salad with Almond Honey Mustard Dressing</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Healthy</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/sandwiches-290x200.jpg 290w" src="/Foodieland/assets/images/sandwiches-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Barbeque Spicy Sandwiches with Chips </h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Snack</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/lettuceWraps-290x200.jpg 290w" src="/Foodieland/assets/images/lettuceWraps-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Firecracker Vegan Lettuce Wraps - Spicy! </h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Seafood</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button" type="button" aria-label="Like" title="Like"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+            <li class="grid__item">
+              <article class="recipe-card recipe-card--transparent">
+                <a class="recipe-card__link" href="/">
+                  <img srcset="/Foodieland/assets/images/ramen-290x200.jpg 290w" src="/Foodieland/assets/images/ramen-290x200.jpg" sizes="(min-width: 290px) 290px, 100vw" width="290" height="200" alt decoding="async" loading="lazy" class="recipe-card__image">
+                  <h3 class="recipe-card__title h6">Chicken Ramen Soup with Mushroom</h3>
+                  <div class="tags recipe-card__tags">
+                    <ul class="tags__list">
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#timer"></use>
+                          </svg>
+                        </span><span class="tags__lable">30 Minutes</span></li>
+                      <li class="tags__item"><span class="icon">
+                          <svg fill="currentColor" stroke="none">
+                            <use href="/Foodieland/assets/images/icons.svg#fork-knife"></use>
+                          </svg>
+                        </span><span class="tags__lable">Japanese</span></li>
+                    </ul>
+                  </div>
+                </a>
+                <button class="recipe-card__like-button is-liked" type="button" aria-label="Dislike" title="Dislike"><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#heart"></use>
+                    </svg>
+                  </span></button>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="subscribe container">
+        <div class="subscribe__inner">
+          <h2 class="subscribe__title">Deliciousness to your inbox</h2>
+          <div class="subscribe__description">
+            <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad minim </p>
+          </div>
+          <form class="subscribe__form">
+            <label class="visually-hidden" for="email">Email</label>
+            <input class="subscribe__input" id="email" name="email" type="email" placeholder="example@mail.com">
+            <button class="button subscribe__button" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__inner container">
+        <div class="footer__body">
+          <div class="footer__info">
+            <a class="logo footer__logo" href="/" title="Home" aria-label="Home">
+              <img class="logo__image" src="/images/logo.svg" alt="" width="110" height="30" loading="lazy">
+            </a>
+            <div class="footer__description">
+              <p>Lorem ipsum dolor sit amet, consectetuipisicing elit,</p>
+            </div>
+          </div>
+          <nav class="footer__menu">
+            <ul class="footer__menu-list">
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="/recipes">Recipes</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="/blog">Blog</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="/contact">Contact</a>
+              </li>
+              <li class="footer__menu-item">
+                <a class="footer__menu-link" href="/about">About us</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer__extra">
+          <div class="footer__copyright">
+            <time dateTime="2026">2026</time>© Flowbase. Powered by <a href="/" target="_blank">Webflow</a>
+          </div>
+          <div class="soc1als footer__soc1als">
+            <ul class="soc1als__list">
+              <li class="soc1als__item">
+                <a class="soc1als__link" href="/" title="Facebook"><span class="visually-hidden">Facebook</span><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#facebook"></use>
+                    </svg>
+                  </span></a>
+              </li>
+              <li class="soc1als__item">
+                <a class="soc1als__link" href="/" title="Twitter"><span class="visually-hidden">Twitter</span><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#twitter"></use>
+                    </svg>
+                  </span></a>
+              </li>
+              <li class="soc1als__item">
+                <a class="soc1als__link" href="/" title="Instagram"><span class="visually-hidden">Instagram</span><span class="icon">
+                    <svg fill="currentColor" stroke="none">
+                      <use href="/Foodieland/assets/images/icons.svg#instagram"></use>
+                    </svg>
+                  </span></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
